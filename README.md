@@ -11,11 +11,11 @@
 
   <br><br>
 
-  <a href="mailto:devshreegohel.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
+  <a href="mailto:devshreegohel@gmail.com">
+    <img src="https://img.shields.io/badge/Email-devshreegohel%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
   </a>
-  <a href="https://github.com/devshree-gohel">
-    <img src="https://img.shields.io/badge/GitHub-devshree--gohel-black?style=for-the-badge&logo=github&logoColor=white&color=1E293B" alt="GitHub Badge" />
+  <a href="https://linkedin.com/in/devshree-gohel">
+    <img src="https://img.shields.io/badge/LinkedIn-devshree--gohel-blue?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2" alt="LinkedIn Badge" />
   </a>
 </div>
 
@@ -32,10 +32,10 @@
     <td width="55%" valign="top">
       <h3><b>🌌 About Me & Research</b></h3>
       <p align="justify">
-        I am a <b>Software Development Engineer</b> and <b>AI/ML Researcher</b> focused on designing scalable distributed systems, training complex neural architectures, and deploying generative AI pipelines into production environments.
+        I am a <b>Software Development Engineer</b> and <b>AI/ML Intern at Trootech Business Solutions</b> focused on designing scalable backend systems, integrating robust machine learning models, and deploying Generative AI pipelines into production.
       </p>
       <p align="justify">
-        My expertise lies at the intersection of <b>Backend Engineering</b> and <b>Data Science</b>. I specialize in building autonomous multi-agent systems, optimizing LLM inference, and constructing high-performance data pipelines using <b>Python, C++, PyTorch, and TensorFlow</b>. I build systems that process data safely, learn dynamically, and scale seamlessly.
+        My expertise lies at the intersection of <b>Backend Engineering</b> and <b>Data Science</b>. With a strong foundation in Data Structures and Algorithms (420+ competitive programming problems solved), I specialize in building autonomous multi-agent systems, RAG (Retrieval-Augmented Generation) pipelines, and RESTful microservices using <b>Python, C++, FastAPI, and LangChain</b>.
       </p>
     </td>
     <td width="45%" align="center" valign="middle">
@@ -56,7 +56,7 @@
 <div align="center">
   <h3><b>🧠 AI / ML & Engineering Stack</b></h3>
   <br>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,pytorch,tensorflow,scikitlearn,opencv,linux,bash,aws,gcp,docker,kubernetes,mysql,postgres,mongodb,git&perline=17" alt="Tech Stack Grid" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,pytorch,scikitlearn,fastapi,postgres,mysql,redis,docker,nginx,githubactions,git,linux&perline=14" alt="Tech Stack Grid" />
 </div>
 
 <br><br>
@@ -74,49 +74,49 @@
 <table border="0" cellpadding="10" cellspacing="10" width="100%">
   <tr>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🤖 Agentic Lab: Multi-Agent AI Framework</h4>
+      <h4 align="center">🏥 MediGuard: Enterprise AI Healthcare</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        Architected an autonomous backend engine orchestrating 4 specialized AI agents (Planner, Researcher, Writer, Editor). Utilizes <b>ReAct paradigms</b> and <b>in-memory RAG grounding</b> to parse external APIs and output publication-ready double-column IEEE PDFs.
+        Engineered an enterprise healthcare platform combining predictive ML (XGBoost classifiers for disease prediction) with a <b>RAG-based medical assistant</b>. Utilized ChromaDB, LangChain, and Celery for asynchronous background document intelligence processing.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangChain-121212?style=flat-square&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
       </div>
     </td>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">👁️ Distributed Computer Vision Pipeline</h4>
+      <h4 align="center">🤖 Agentic Lab: Multi-Agent AI Framework</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        Built a scalable inference pipeline for real-time object detection and segmentation. Leveraged <b>YOLO architectures</b> and <b>PyTorch</b>, containerized with <b>Docker</b>, to process high-throughput video streams across distributed edge nodes.
+        Architected an autonomous backend engine orchestrating specialized AI agents (Planner, Researcher, Writer, Editor). Utilizes <b>ReAct paradigms</b> and <b>in-memory RAG grounding</b> to parse external APIs and compile publication-ready double-column IEEE PDFs.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/GenAI-000000?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
       </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">📈 Deep Neural Risk Classifier</h4>
+      <h4 align="center">📈 Retail AI Analytics Platform (Internship)</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        Trained deep Feed-Forward Neural Networks (FNNs) using <b>TensorFlow</b> to classify complex financial risk datasets. Performed advanced feature engineering, hyperparameter tuning, and gradient optimization for 95%+ accuracy.
+        Building a production-grade analytics platform integrating multi-source retail data. Applying advanced ML models for forecasting, NLP, and clustering, alongside a <b>GenAI assistant</b> designed for natural language querying and automated decision support.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+        <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+        <img src="https://img.shields.io/badge/NLP-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Data_Pipelines-FF6F00?style=flat-square&logo=jupyter&logoColor=white" />
       </div>
     </td>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">⚡ High-Concurrency REST Microservices</h4>
+      <h4 align="center">🏫 Campus Resource Backend System</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        Engineered distributed microservices using <b>Java & Spring Boot</b> to handle millions of transactions. Implemented stateless JWT security, database connection pooling, and message queues (Kafka) to ensure 99.9% uptime.
+        Architected 15+ secure RESTful APIs to handle highly concurrent resource booking workflows. Designed complex conflict-detection algorithms to prevent double-bookings, implementing strict JWT-based RBAC authentication and achieving 95% test coverage.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       </div>
     </td>
   </tr>
@@ -142,6 +142,7 @@
           <!-- Cyberpunk/AI Theme for Dark Mode -->
           <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=synthwave&hide_border=true&bg_color=00000000&title_color=00F0FF&icon_color=F52293&text_color=B3B9C5">
           <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569">
+          <!-- Note: The username here is required for the API to generate the SVG images properly. It will not train models, it just fetches your public GitHub stats. -->
           <img src="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569" width="100%" alt="GitHub Stats" />
         </picture>
       </td>
@@ -178,11 +179,11 @@
   <p>Available for SDE Roles, ML Engineering, and Academic Research Collaborations.</p>
   <br>
   
-  <a href="mailto:devshreegohel.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
+  <a href="mailto:devshreegohel@gmail.com">
+    <img src="https://img.shields.io/badge/Email-devshreegohel%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
   </a>
-  <a href="https://github.com/devshree-gohel">
-    <img src="https://img.shields.io/badge/GitHub-devshree--gohel-black?style=for-the-badge&logo=github&logoColor=white&color=1E293B" alt="GitHub Badge" />
+  <a href="https://linkedin.com/in/devshree-gohel">
+    <img src="https://img.shields.io/badge/LinkedIn-devshree--gohel-blue?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2" alt="LinkedIn Badge" />
   </a>
 </div>
 
