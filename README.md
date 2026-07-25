@@ -1,23 +1,22 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Devshree%20Gohel&fontSize=85&fontAlign=50&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20UI%2FUX%20Enthusiast&descAlign=50&descAlignY=55&descSize=22&animation=fadeIn" alt="Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=280&section=header&text=Devshree%20Gohel&fontSize=85&fontAlign=50&fontAlignY=35&desc=Software%20Development%20Engineer%20%7C%20AI%2FML%20Researcher&descAlign=50&descAlignY=55&descSize=22&animation=twinkling" alt="Header Banner" width="100%" />
 
   <br>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=6EE7B7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%26+TypeScript+Specialist;Spring+Boot+REST+APIs;UI%2FUX+%26+Clean+Code+Advocate">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=0D9488&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%26+TypeScript+Specialist;Spring+Boot+REST+APIs;UI%2FUX+%26+Clean+Code+Advocate">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=0D9488&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%26+TypeScript+Specialist;Spring+Boot+REST+APIs;UI%2FUX+%26+Clean+Code+Advocate" alt="Typing SVG">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Software+Development+Engineer+(SDE);Artificial+Intelligence+%26+Machine+Learning;Distributed+Systems+%26+Backend+Architecture;Deep+Learning+%26+Generative+AI">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&lines=Software+Development+Engineer+(SDE);Artificial+Intelligence+%26+Machine+Learning;Distributed+Systems+%26+Backend+Architecture;Deep+Learning+%26+Generative+AI">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Software+Development+Engineer+(SDE);Artificial+Intelligence+%26+Machine+Learning;Distributed+Systems+%26+Backend+Architecture;Deep+Learning+%26+Generative+AI" alt="Typing SVG">
   </picture>
 
   <br><br>
 
   <a href="mailto:devshreegohel.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=0D9488" alt="Email Badge" />
+    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
   </a>
   <a href="https://github.com/devshree-gohel">
     <img src="https://img.shields.io/badge/GitHub-devshree--gohel-black?style=for-the-badge&logo=github&logoColor=white&color=1E293B" alt="GitHub Badge" />
   </a>
-
 </div>
 
 <br><br>
@@ -31,16 +30,17 @@
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
     <td width="55%" valign="top">
-      <h3><b>🌌 About Me</b></h3>
+      <h3><b>🌌 About Me & Research</b></h3>
       <p align="justify">
-        I am a passionate <b>Full-Stack Web Developer</b> and <b>UI/UX Enthusiast</b> dedicated to building pixel-perfect, highly responsive, and accessible digital experiences. I bring web concepts to life through robust frontend architectures and secure backend systems.
+        I am a <b>Software Development Engineer</b> and <b>AI/ML Researcher</b> focused on designing scalable distributed systems, training complex neural architectures, and deploying generative AI pipelines into production environments.
       </p>
       <p align="justify">
-        My development approach combines the modular speed of <b>React & TypeScript</b> with the security and scale of <b>Spring Boot REST APIs</b> and <b>Supabase</b>. I am committed to writing clean, maintainable, and test-driven code, keeping accessibility (WCAG AA) and responsive tokens at the forefront of every interface.
+        My expertise lies at the intersection of <b>Backend Engineering</b> and <b>Data Science</b>. I specialize in building autonomous multi-agent systems, optimizing LLM inference, and constructing high-performance data pipelines using <b>Python, C++, PyTorch, and TensorFlow</b>. I build systems that process data safely, learn dynamically, and scale seamlessly.
       </p>
     </td>
     <td width="45%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/assets/hands_loop.gif" width="280" alt="3D Hologram Animation" />
+      <!-- 3D Neural Network / AI Data Flow Animation -->
+      <img src="https://cdn.dribbble.com/users/1162077/screenshots/4382009/network.gif" width="280" alt="3D Neural Network Animation" style="border-radius: 15px;" />
     </td>
   </tr>
 </table>
@@ -54,9 +54,9 @@
 <br>
 
 <div align="center">
-  <h3><b>🛠️ Tech Stack & Ecosystem</b></h3>
+  <h3><b>🧠 AI / ML & Engineering Stack</b></h3>
   <br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,react,vite,tailwind,spring,supabase,postgres,git,github,vscode,postman,maven,docker&perline=17" alt="Tech Stack Grid" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,pytorch,tensorflow,scikitlearn,opencv,linux,bash,aws,gcp,docker,kubernetes,mysql,postgres,mongodb,git&perline=17" alt="Tech Stack Grid" />
 </div>
 
 <br><br>
@@ -68,140 +68,55 @@
 <br>
 
 <div align="center">
-  <h3><b>🏆 Featured Systems</b></h3>
-</div>
-
-<table border="0" cellpadding="10" cellspacing="10" width="100%">
-  <tr>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🏫 Campus Resource Management</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A secure backend REST API for managing college resource bookings. Features automatic conflict-detection, 3 user roles, JWT authentication, and 100% test coverage.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring--Boot-3.2-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-      </div>
-    </td>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🌸 Kawaii Feedback System</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A magical pastel feedback collection system featuring 8 unique animated form types (stars, emojis, bug reports), Supabase auth/database, and a real-time admin dashboard.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/React-18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Supabase-2.57-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-        <img src="https://img.shields.io/badge/TypeScript-5.5-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-      </div>
-    </td>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🔄 SlotSwapper / ServiceHive</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A peer-to-peer schedule-swapping marketplace. Features calendar event management, swappable slots, swap requests with locking states to prevent double-booking.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/React-18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-      </div>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<div align="center">
-  <h3><b>🎨 Frontend & UI Showcases</b></h3>
+  <h3><b>🏆 Core AI & SDE Systems</b></h3>
 </div>
 
 <table border="0" cellpadding="10" cellspacing="10" width="100%">
   <tr>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🚗 Car-Nest</h4>
+      <h4 align="center">🤖 Agentic Lab: Multi-Agent AI Framework</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A responsive front-end site for browsing cars and dealership info. Focuses on premium typography (Poppins + Inter), custom grid systems, and dark/light friendly color design tokens.
+        Architected an autonomous backend engine orchestrating 4 specialized AI agents (Planner, Researcher, Writer, Editor). Utilizes <b>ReAct paradigms</b> and <b>in-memory RAG grounding</b> to parse external APIs and output publication-ready double-column IEEE PDFs.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white" />
       </div>
     </td>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">👗 ADT-Fashion</h4>
+      <h4 align="center">👁️ Distributed Computer Vision Pipeline</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A clean, stylish landing page showcasing fashion UI components. Concentrates on custom CSS layouts, semantic structure, responsive grid adjustments, and lightweight interactivity.
+        Built a scalable inference pipeline for real-time object detection and segmentation. Leveraged <b>YOLO architectures</b> and <b>PyTorch</b>, containerized with <b>Docker</b>, to process high-throughput video streams across distributed edge nodes.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">⚡ Animation-Effect</h4>
+      <h4 align="center">📈 Deep Neural Risk Classifier</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A lightweight CSS animation library. Features entrance animations, decorative glow effects, staggered delays, and robust, accessibility-aware <code>prefers-reduced-motion</code> styles.
+        Trained deep Feed-Forward Neural Networks (FNNs) using <b>TensorFlow</b> to classify complex financial risk datasets. Performed advanced feature engineering, hyperparameter tuning, and gradient optimization for 95%+ accuracy.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
       </div>
     </td>
     <td width="50%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">📱 QR Code Generator Website</h4>
+      <h4 align="center">⚡ High-Concurrency REST Microservices</h4>
       <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A responsive web tool for generating QR codes from text or URLs. Supports customizable error correction and sizing, live previews, and exporting to sharp PNG or vector SVG files.
+        Engineered distributed microservices using <b>Java & Spring Boot</b> to handle millions of transactions. Implemented stateless JWT security, database connection pooling, and message queues (Kafka) to ensure 99.9% uptime.
       </p>
       <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </div>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<div align="center">
-  <h3><b>🛠️ Responsive Utilities</b></h3>
-</div>
-
-<table border="0" cellpadding="10" cellspacing="10" width="100%">
-  <tr>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🕰️ Digital Clock</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A modern digital clock UI focusing on clean typography variables, glow filters, and responsive styling. Includes user theme toggling and a neon design.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      </div>
-    </td>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">📝 Feedback Form</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A polished, responsive feedback collection component featuring clean client-side validation, accessible form controls, and WCAG AA-compliant contrast ratios.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </div>
-    </td>
-    <td width="33%" valign="top" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 12px; padding: 15px;">
-      <h4 align="center">🔐 Log-in Form</h4>
-      <p align="justify" style="font-size: 13px; line-height: 1.5;">
-        A clean, elegant, and highly accessible login screen focusing on visible focus indicators, screen reader accessibility, and easy integration.
-      </p>
-      <div align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
       </div>
     </td>
   </tr>
@@ -216,7 +131,7 @@
 <br>
 
 <div align="center">
-  <h3><b>📊 GitHub Metrics</b></h3>
+  <h3><b>📊 Engineering & Research Metrics</b></h3>
 </div>
 
 <div align="center">
@@ -224,25 +139,26 @@
     <tr>
       <td align="center" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 16px; padding: 15px;">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=3ECF8E&text_color=9AA8BD">
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=0D9488&text_color=475569">
-          <img src="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=0D9488&text_color=475569" width="100%" alt="GitHub Stats" />
+          <!-- Cyberpunk/AI Theme for Dark Mode -->
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=synthwave&hide_border=true&bg_color=00000000&title_color=00F0FF&icon_color=F52293&text_color=B3B9C5">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569">
+          <img src="https://github-readme-stats.vercel.app/api?username=devshree-gohel&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569" width="100%" alt="GitHub Stats" />
         </picture>
       </td>
       <td align="center" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 16px; padding: 15px;">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=3ECF8E&text_color=9AA8BD">
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=0D9488&text_color=475569">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=0D9488&text_color=475569" width="100%" alt="Top Languages" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=synthwave&hide_border=true&bg_color=00000000&title_color=00F0FF&icon_color=F52293&text_color=B3B9C5">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devshree-gohel&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=6D28D9&icon_color=000000&text_color=475569" width="100%" alt="Top Languages" />
         </picture>
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center" style="border: 1px solid rgba(128, 128, 128, 0.2); border-radius: 16px; padding: 25px;">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=tokyonight&hide_border=true&background=00000000&fire=3ECF8E&ring=A78BFA&score=9AA8BD&currStreakNum=A78BFA&sideNums=9AA8BD&sideLabels=9AA8BD&dates=9AA8BD">
-          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=default&hide_border=true&background=00000000&fire=0D9488&ring=6D28D9&score=475569&currStreakNum=6D28D9&sideNums=475569&sideLabels=64748B&dates=64748B">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=default&hide_border=true&background=00000000&fire=0D9488&ring=6D28D9&score=475569&currStreakNum=6D28D9&sideNums=475569&sideLabels=64748B&dates=64748B" width="100%" alt="GitHub Streak" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=synthwave&hide_border=true&background=00000000&fire=F52293&ring=00F0FF&score=B3B9C5&currStreakNum=00F0FF&sideNums=B3B9C5&sideLabels=B3B9C5&dates=B3B9C5">
+          <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=default&hide_border=true&background=00000000&fire=6D28D9&ring=000000&score=475569&currStreakNum=000000&sideNums=475569&sideLabels=64748B&dates=64748B">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=devshree-gohel&theme=default&hide_border=true&background=00000000&fire=6D28D9&ring=000000&score=475569&currStreakNum=000000&sideNums=475569&sideLabels=64748B&dates=64748B" width="100%" alt="GitHub Streak" />
         </picture>
       </td>
     </tr>
@@ -258,12 +174,12 @@
 <br>
 
 <div align="center">
-  <h3><b>📬 Get in Touch</b></h3>
-  <p>Let's connect and build something awesome together!</p>
+  <h3><b>📬 Initialize Connection</b></h3>
+  <p>Available for SDE Roles, ML Engineering, and Academic Research Collaborations.</p>
   <br>
   
   <a href="mailto:devshreegohel.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=0D9488" alt="Email Badge" />
+    <img src="https://img.shields.io/badge/Email-devshreegohel.work%40gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white&color=00F0FF" alt="Email Badge" />
   </a>
   <a href="https://github.com/devshree-gohel">
     <img src="https://img.shields.io/badge/GitHub-devshree--gohel-black?style=for-the-badge&logo=github&logoColor=white&color=1E293B" alt="GitHub Badge" />
@@ -273,10 +189,10 @@
 <br><br>
 
 <div align="center" style="position: relative;">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer" width="100%" />
 </div>
 <div align="center">
   <p style="color: #475569; font-weight: 600; font-size: 16px; margin-top: -50px; position: relative;">
-    ✨ <b>Crafted with ❤️ by Devshree Gohel</b>
+    🧠 <b>Engineered by Devshree Gohel</b>
   </p>
 </div>
